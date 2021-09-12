@@ -13,30 +13,40 @@ $schema: Slideshow
             可视宽度: 大
         - 文本:
             内容: |
-             ###Part1 如何判断岗位前景
+             ###Part1 面试的3大本质
             对齐: 居中
         - 换行:
 
         - 图片:
-            路径: https://static.cleword.cn/uploads/89ffb262/QPdJ3zrbfkZEBCFIsodfl.JPG
+            路径: https://static.cleword.cn/uploads/89ffb262/5DY5aWYbiAHdMJMnz8wCn.JPG
             尺寸: 6
             对齐: 居中
         - 换行:
 
         - 文本:
-            内容: 一般来说，只要你了解以下**4个维度**，就能基本判断一个岗位是否值得你从事了。                         
+            内容: 任何面试问题，其实都离开不这3大本质问题。                    
             对齐: 居左
         - 换行:            
 
         - 图片:
-            路径: https://static.cleword.cn/uploads/89ffb262/1F1HbDDK_QUFV4LzHwyHA.JPG
+            路径: https://static.cleword.cn/uploads/89ffb262/IZYCoSLmEpbNES-OGmleN.JPG
             尺寸: 7
             对齐: 居中
         - 换行:
 
+        - 文本:
+            内容: 当你清楚了这点之后，你在面试的时候就要先思考：面试官想考察的，到底是哪个问题？然后再去回答。  
+            对齐: 居左
+        - 换行:   
 
+        - 文本:
+            内容: 如何摆正面试的心态，以及如何克服面试的紧张情绪。
+  
+            对齐: 居左
+        - 换行:   
+          
         - 图片:
-            路径: https://static.cleword.cn/uploads/89ffb262/Z2635y5Znd2zuH8K-31Xa.JPG
+            路径: https://static.cleword.cn/uploads/89ffb262/kHOyvH2wW2LiC027dcQER.JPG
             尺寸: 7
             对齐: 居中
         - 换行:
