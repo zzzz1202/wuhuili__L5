@@ -145,14 +145,5 @@ $schema: Dialog
     - 图片:
         地址: https://static.cleword.cn/uploads/89ffb262/vLTDn1J_kZkhZV7LBtnr5.JPG
 
-    - 发言:
-        谁: 小哈哥
-        说:
-        - 当你了解这个之后，你就会发现你在考虑转行或者转岗的时候，可能性就会大大提高。
-        - 当你清楚如何分析自身、行业和岗位，也对换行换岗的2个常见问题有了认识之后，最终如何确定自己的职业定位呢？
-        - 我们最后来看Part3：职业定位的3种情况。
-
-    - 图片:
-        地址: https://static.cleword.cn/uploads/89ffb262/p_5PmYmpzTbnVkOChBXzZ.JPG
 
     - 调用: 目录
