@@ -54,7 +54,7 @@ $schema: Dialog
 
     - 音频: 
         姓名: 小哈哥
-        路径: https://static.cleword.cn/uploads/89ffb262/AO-9p47OQo4vV-klObp1t.mp3
+        url: https://static.cleword.cn/uploads/89ffb262/AO-9p47OQo4vV-klObp1t.mp3
 
     - 发言:
         谁: 小哈哥
@@ -100,7 +100,7 @@ $schema: Dialog
 
     - 音频: 
         姓名: 小哈哥
-        路径: https://static.cleword.cn/uploads/89ffb262/ZK76PGAlcQS-CNSpSQJNj.mp3
+        url: https://static.cleword.cn/uploads/89ffb262/ZK76PGAlcQS-CNSpSQJNj.mp3
 
     - 发言:
         谁: 小哈哥
