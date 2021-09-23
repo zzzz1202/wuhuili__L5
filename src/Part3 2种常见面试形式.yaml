@@ -68,10 +68,12 @@ $schema: Dialog
     - 图片:
         地址: https://static.cleword.cn/uploads/89ffb262/PmLGw_r5nbgZ9DzF_R0fW.JPG
 
-    - 发言:
-        谁: 我
-        说:
-        - 那对于压力面试的形式，我应该怎么应对呢？
+
+
+
+    - 单选:
+        选项:
+          - 遇到压力面试的话，我该怎么应对呢？
 
     - 发言:
         谁: 小哈哥
